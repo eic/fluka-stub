@@ -7,7 +7,7 @@
 #   make install PREFIX=/where/to
 #
 # The version is the version of FLUKA whose common blocks these are.
-VERSION = 4-5.1
+VERSION = 4-5.2
 
 # make's own default for FC is f77
 ifeq ($(origin FC),default)

@@ -1,4 +1,4 @@
-*     Declarations with the layout of the FLUKA 4-5.1 include file of
+*     Declarations with the layout of the FLUKA 4-5.2 include file of
 *     the same name, to compile code that calls FLUKA where FLUKA is not
 *     installed. Not part of FLUKA (https://fluka.cern, CERN and INFN).
       PARAMETER ( MXXRGN =20000 )
@@ -19,7 +19,7 @@
       PARAMETER ( MEVPRD =  700 )
       PARAMETER ( KXHEAV =   40 )
       PARAMETER ( NALLWP =   64 )
-      PARAMETER ( NELEMX =   90 )
+      PARAMETER ( NELEMX =  100 )
       PARAMETER ( MPDPDX =   33 )
       PARAMETER ( MXHTTR =  260 )
       PARAMETER ( MXSEAX =   30 )

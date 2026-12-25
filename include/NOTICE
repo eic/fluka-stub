@@ -1,0 +1,13 @@
+The files in this directory are derived from include files of FLUKA
+(https://fluka.cern), copyright CERN and INFN. They contain only the
+declarations that fix the memory layout of FLUKA common blocks:
+parameters, types and COMMON statements, without comments or code.
+
+They are provided for one purpose: to compile code that calls FLUKA in
+places where FLUKA is not installed, so that the result can run with a
+FLUKA installation.
+
+They are not covered by the MIT license of this repository, and no
+license is granted on them. They are not part of FLUKA, do not replace
+it, and do not replace a FLUKA licence. FLUKA is available only from
+https://fluka.cern, under the licences published there.
